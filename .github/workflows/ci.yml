@@ -9,7 +9,7 @@ on:
 jobs:
   checks:
     name: Check and build (Python ${{ matrix.python-version }})
-    runs-on: ubuntu-latest
+    runs-on: github-runner-kneutral-medium
     strategy:
       fail-fast: false
       matrix:
